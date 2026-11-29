@@ -8,6 +8,7 @@ format:
     code-fold: true
 execute:
   enabled: true
+  warning: false
 jupyter: python3
 image: "image.png"
 ---
