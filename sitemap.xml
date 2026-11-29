@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://akkikek.xyz/about.html</loc>
-    <lastmod>2026-09-23T09:54:00.037Z</lastmod>
-  </url>
-  <url>
-    <loc>https://akkikek.xyz/posts/softwares/2020-05-21-softwares-i-use.html</loc>
-    <lastmod>2026-09-23T09:54:00.094Z</lastmod>
-  </url>
-  <url>
-    <loc>https://akkikek.xyz/index.html</loc>
-    <lastmod>2026-09-23T09:54:00.061Z</lastmod>
-  </url>
-  <url>
     <loc>https://akkikek.xyz/teaching.html</loc>
-    <lastmod>2026-09-23T09:54:00.099Z</lastmod>
-  </url>
-  <url>
-    <loc>https://akkikek.xyz/posts/low-resource-langs-india/2020-07-30-endangered-languages-of-india.html</loc>
-    <lastmod>2026-09-23T09:54:00.092Z</lastmod>
+    <lastmod>2026-11-29T18:31:23.832Z</lastmod>
   </url>
   <url>
     <loc>https://akkikek.xyz/publications.html</loc>
-    <lastmod>2026-09-23T09:54:00.098Z</lastmod>
+    <lastmod>2026-11-29T18:31:23.831Z</lastmod>
+  </url>
+  <url>
+    <loc>https://akkikek.xyz/posts/softwares/2020-05-21-softwares-i-use.html</loc>
+    <lastmod>2026-11-29T18:31:23.828Z</lastmod>
+  </url>
+  <url>
+    <loc>https://akkikek.xyz/about.html</loc>
+    <lastmod>2026-11-29T18:31:23.769Z</lastmod>
+  </url>
+  <url>
+    <loc>https://akkikek.xyz/posts/low-resource-langs-india/2020-07-30-endangered-languages-of-india.html</loc>
+    <lastmod>2026-11-29T18:31:23.825Z</lastmod>
+  </url>
+  <url>
+    <loc>https://akkikek.xyz/index.html</loc>
+    <lastmod>2026-11-29T18:31:23.793Z</lastmod>
   </url>
 </urlset>
