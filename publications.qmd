@@ -10,7 +10,7 @@ title: "Publications"
 
 ## Conference Proceedings
         
-`submitted` &emsp; **Kakolu Ramarao. A**, Tang, K., Petersen, W. & Baer-Henney, D. [Probing Character-level Transformers for the Spanish L-shaped Morphome](https://doi.org/10.48550/arXiv.2608.03452). Preprint: [https://doi.org/10.48550/arXiv.2608.03452](https://doi.org/10.48550/arXiv.2608.03452)
+`accepted` &emsp; **Kakolu Ramarao. A**, Tang, K., Petersen, W. & Baer-Henney, D. [Probing Character-level Transformers for the Spanish L-shaped Morphome](https://doi.org/10.48550/arXiv.2608.03452). In *Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)*, Athens, Greece. Association for Computational Linguistics. Preprint: [https://doi.org/10.48550/arXiv.2608.03452](https://doi.org/10.48550/arXiv.2608.03452)
 
 `2026` &emsp; **Kakolu Ramarao. A**. [Keyboards for the Endangered Idu Mishmi Language](http://lrec-conf.org/proceedings/lrec2026/workshops/sigul/2026.sigul-1.0.pdf). In *Proceedings of the SIGUL 2026 Joint Workshop with ELE, EURALI, and DCLRL: Towards Inclusivity and Equality: Language Resources and Technologies for Under-Resourced and Endangered Languages at LREC 2026* (pp. 49–54), Palma de Mallorca, Spain. ELRA Language Resources Association. [http://lrec-conf.org/proceedings/lrec2026/workshops/sigul/2026.sigul-1.0.pdf](http://lrec-conf.org/proceedings/lrec2026/workshops/sigul/2026.sigul-1.0.pdf)
 
