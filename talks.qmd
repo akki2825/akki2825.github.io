@@ -1,0 +1,49 @@
+---
+title: "Talks and Presentations"
+---
+
+## Peer-reviewed Talks
+
+`accepted` &emsp; "Bye-lingual: teaching first-language attrition through (dis)fluency markers in a research-based Seminar" at the *2nd Speech Patterns and (Dis)fluency Markers: Insights from Spoken Corpora*, Bucharest, Romania. Co-author: Pamela Villar González.
+
+`2026` &emsp; "Teaching Phonological Theory using Automatic Speech Recognition" at the *6th International Symposium on Applied Phonetics (ISAPh)*, Hiroshima, Japan. Co-author: Erdin Mujezinović. [Slides](https://erd-ling.github.io/talks/mujezinovic_kakolu_isaph_2026.pdf)
+
+`2024` &emsp; "Community-driven Language Revitalization: Translating Children's Literature in K'man Mishmi" at the *International Conference on Language, Ecology and Culture 2024*, NEILAC, Guwahati, India. Co-authors: Sakelu Chikro and Pamir Gogoi. [Slides](https://akkikek.xyz/presentations/iclc2024.pdf)
+
+`2024` &emsp; "KlarTextCoders at StaGE: Automatic Statement Annotations for German Easy Language" at the *Konferenz zur Verarbeitung natürlicher Sprache (KONVENS) 2024*, University of Vienna, Austria. Co-authors: Wiebke Petersen, Anna Sophia Stein, Emma Stein, and Hanxin Xia.
+
+`2024` &emsp; "A computational approach to understanding the cognitive reality of morphomic patterns: the case of L-shaped morphomes in Spanish" at the *Annual Meeting of Linguistics Association of Great Britain and Northern Ireland 2024*, Newcastle University, United Kingdom. Co-authors: Kevin Tang and Dinah Baer-Henney. [Slides](https://akkikek.xyz/presentations/lagb2024.pdf)
+
+`2024` &emsp; "Acoustic Analysis of Vowels in Idu Mishmi" at the *27th Himalayan Languages Symposium*, IIT Guwahati, India. Co-author: Pamir Gogoi.
+
+`2023` &emsp; "From Zero to Terminal Hero" at the *32nd Tagung der Computerlinguistik-Studierenden (TaCoS)*, Heinrich Heine University, Düsseldorf, Germany. [Slides](https://tacosconference.github.io/css/2024_style/TalkSlides/RAMARAO.pdf)
+
+`2023` &emsp; "Machine Transliteration between two Persian Dialects - The Case of Farsi and Tajiki" at the *32nd Tagung der Computerlinguistik-Studierenden (TaCoS)*, Heinrich Heine University, Düsseldorf, Germany. Co-authors: Rayyan Merchant and Kevin Tang.
+
+`2023` &emsp; "Can Neural Networks learn human-like behavior when inflecting verbs? The case of Spanish" at the *Five-Minute Linguist competition, Linguistic Society of America 97th Annual Meeting*, Denver, Colorado, United States of America.
+
+`2023` &emsp; "Modeling irregular morphological patterns using Transformers" at the *HeiCAD Lightning Talks*, Heinrich Heine University, Düsseldorf, Germany.
+
+## Invited Talks
+
+`2025` &emsp; "Python for Linguists" at Christ University, Bengaluru, India. [Notebook](https://colab.research.google.com/drive/12BC9f1lYxQArAXRIcfVWNwytc4ih6X0B)
+
+`2025` &emsp; "AI in Our Lives: The Ethics of AI Assistants" at the [*Tag der Forschung 2025*](https://tagderforschung.hhu.de/), Heinrich Heine University, Düsseldorf, Germany. [Slides](https://akkikek.xyz/presentations/tagderforschung2025.pdf)
+
+`2021` &emsp; "Language Revitalization: A case of Idu Mishmi" at Microsoft Research India.
+
+`2021` &emsp; "Language Revitalization" at Navana Tech.
+
+## Peer-reviewed Posters
+
+`2024` &emsp; "AnglistikVoices: an L2 English speech dataset for educational and technological advancement in speech technology" at *LabPhon 19*, Hangyang University, Seoul, South Korea. Co-author: Anna Sophia Stein. [Poster](https://akkikek.xyz/presentations/labphon19_poster.pdf)
+
+`2023` &emsp; "Acoustic duration and typing timing - same, same... but different?" at *Phonetics and Phonology in Europe 2023*, Nijmegen, Netherlands. Co-authors: Julia Muschalik, Dominic Schmitz, and Dinah Baer-Henney.
+
+`2023` &emsp; "Modeling irregular morphological patterns with recurrent neural network: the case of the L-shaped morphome" at the *13th Mediterranean Morphology Meeting*, University of the Aegean, Greece. Co-authors: Kevin Tang and Dinah Baer-Henney.
+
+## Non-peer-reviewed Posters
+
+`2026` &emsp; "Keyboards for the Endangered Idu Mishmi Language" at the *SIGUL 2026 Joint Workshop with ELE, EURALI, and DCLRL: Towards Inclusivity and Equality: Language Resources and Technologies for Under-Resourced and Endangered Languages at LREC 2026*, Palma de Mallorca, Spain. [Poster](https://akkikek.xyz/presentations/sigul2026-poster.pdf)
+
+`2025` &emsp; "Frequency matters: Modeling irregular morphological patterns in Spanish with Transformers" at the *63rd Association for Computational Linguistics*, Vienna, Austria. Co-authors: Kevin Tang and Dinah Baer-Henney. [Poster](https://akkikek.xyz/presentations/acl_poster_2025.pdf)
