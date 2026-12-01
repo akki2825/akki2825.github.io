@@ -10,6 +10,7 @@ website:
       - about.qmd
       - teaching.qmd
       - publications.qmd
+      - talks.qmd
       - icon: rss
         href: index.xml
   page-footer:
