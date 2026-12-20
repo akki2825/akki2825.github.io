@@ -4,6 +4,12 @@ image: profile.jpg
 about:
   template: trestles
   links:
+    - icon: envelope
+      text: Email
+      href: mailto:kakolura@hhu.de
+    - icon: globe
+      text: Website
+      href: https://akkikek.xyz
     - icon: twitter
       text: Twitter
       href: https://twitter.com/akhilesh_k_r
@@ -18,12 +24,12 @@ about:
       href: resume.pdf
 ---
 
-Hello! I am Akhilesh Kakolu Ramarao. I am a PhD student at the Heinrich Heine University supervised by [Prof. Dr. Kevin Tang](https://kevintang.org/) and [Dr. Dinah Baer-Henney](https://blogs.phil.hhu.de/dbh13/). I use computational modeling to understand how people process language. Specifically, I focus on modeling morphological patterns in Romance languages.
+Hello! I am Akhilesh Kakolu Ramarao. I am a doctoral researcher at Heinrich-Heine-Universität Düsseldorf, where I have submitted my Ph.D. thesis in General Linguistics, supervised by [Prof. Dr. Kevin Tang](https://kevintang.org/) and [Prof. Dr. Wiebke Petersen](https://user.phil-fak.uni-duesseldorf.de/~petersen). I use computational modeling to understand how people process language. Specifically, I focus on modeling morphological patterns in Romance languages.
 
-In addition to my research, I teach computational linguistics courses at the Department of English Language and Linguistics. I am also a member of the [Slamlab](https://slam.phil.hhu.de/) research group.
+My research interests are computational linguistics, computational morphology, and language revitalization. In addition to my research, I teach computational linguistics courses at the Department of English Language and Linguistics and am a member of the [Slamlab](https://slam.phil.hhu.de/) research group.
 
-I am actively engaged in language revitalization efforts for indigenous communities in Arunachal Pradesh, India, with a focus on Idu Mishmi and K'man Mishmi languages.
+I am actively engaged in language revitalization efforts for indigenous communities in Arunachal Pradesh, India, with a focus on Idu Mishmi and K'man Mishmi. This work includes building the first Idu Mishmi–English e-dictionary and the first Android and Windows keyboards for the Idu Mishmi orthography, as well as volunteering with the Idu Mishmi Cultural and Literary Society (IMCLS) and the Lohit Youth Library Network.
 
-In my previous life, I have worked on building multilingual chatbots and voice assistants at [Skit.ai](https://skit.ai/), as an NLP Researcher at [CivicDataLab](https://civicdatalab.in/) and as a Software Engineer at [Ramco Systems](https://ramco.com).
+In my previous life, I worked on building multilingual chatbots and voice assistants at [Skit.ai](https://skit.ai/), as an NLP Researcher at [CivicDataLab](https://civicdatalab.in/), and as a Software Engineer at [Ramco Systems](https://ramco.com). I have also consulted for XRI Institute and Vrook, working on a searchable catalogue for endangered languages and an Open edX platform for engineering colleges in Karnataka, India.
 
-To know more about my work, you can check my resume [here](resume.pdf).
+For the latest updates on my work, you can check my [CV](resume.pdf), [publications](publications.qmd), and [talks](talks.qmd).
