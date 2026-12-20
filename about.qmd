@@ -13,6 +13,9 @@ about:
     - icon: twitter
       text: Twitter
       href: https://twitter.com/akhilesh_k_r
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/akkikek.bsky.social
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/akhilesh-kr/
